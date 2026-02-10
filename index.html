@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <title>...</title>
+</head>
+
+<body>
+    <audio autoplay loop unmuted id="song1">
+        <source src="music/A Lonely Cherry Tree.mp3" type="audio/mp3">
+    </audio>
+     <audio id="song2">
+        <source src="music/Sad Violin 8 bit.mp3" type="audio/mp3">
+    </audio>
+    <audio id="song3">
+        <source src="music/Overslept - Faye Webster instrumental.mp3" type="audio/mp3">
+    </audio>
+    
+    
+
+
+    <div class="elementsContainer active">
+        <div class="elementsBox active" id="chiikawacontentWave">
+            <div class="btnChoice1"><button class="sound-btn" id="btnChoice1" onclick="showForm('chiikawacontentTalk')">Hello :3</button>
+            </div>
+            <div class="usrResponse">
+                <p>your response:</p>
+            </div>
+            <div class="img1"><img src="photos/Chiikawa Wave.gif" id="imgWave"></div>
+            <div class="chikDialogue1">
+                <p id="chikaDialogueid">Helloo theree!</p>
+            </div>
+        </div>
+
+        <div class="elementsBox" id="chiikawacontentTalk">
+            <div class="btnChoice1"><button class="sound-btn" id="btnChoice2" onclick="showForm('chiikawacontentsecondTalk')">Ohh, what is
+                    it?</button></div>
+            <div class="usrResponse">
+                <p>your response:</p>
+            </div>
+            <div class="img1"><img src="photos/Chiikawa talk.gif" id="imgWave"></div>
+            <div class="chikDialogue1">
+                <p id="chikaDialogueid">Ive got a question :3</p>
+            </div>
+        </div>
+
+        <div class="elementsBox" id="chiikawacontentsecondTalk">
+            <div class="btnChoice1"><button class="sound-btn" id="btnChoice3" onclick="makeBigger(); switchImage(); hideText(); changeSong('song2');">Nah I
+                    hate you</button></div>
+            <div class="btnChoice1"><button class="sound-btn" id="growBtn" onclick="showForm('chiikawacontentthirdTalk'); changeSong('song3');">Yesssss!</button></div>
+            <div class="usrResponse">
+                <p id="response">your response:</p>
+            </div>
+            <div class="img1"><img src="photos/chiikawa flowers.gif" id="imgWave1"></div>
+            <div class="chikDialogue1">
+                <p id="chikaDialogueid1">Will you be my Valentine? :></p>
+            </div>
+        </div>
+
+        <div class="elementsBox" id="chiikawacontentthirdTalk">
+            <div class="img1"><img src="photos/Chiikawa talk.gif" id="imgWaveAnimated"></div>
+            <div class="chikDialogue1">
+                <p id="chikaDialogueid1">YAYYYYYYY! See you sooon!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
